@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-container">
+      <div class="logo">Your Name</div>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#calculator" class="nav-link">Calculator</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <h1 class="hero-title">Hi, I'm Your Name</h1>
+        <p class="hero-subtitle">I build clean, modern and user-friendly digital experiences.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-number">12+</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Years Learning</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Passion</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+          I'm a passionate learner and developer focused on creating beautiful, functional digital experiences.
+          With a strong foundation in web development and design principles, I enjoy solving problems and bringing
+          creative ideas to life. I believe in writing clean code and designing with the user in mind.
+        </p>
+
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="card-icon">🎨</div>
+            <h3>Design</h3>
+            <p>Creating beautiful and intuitive user interfaces with attention to detail.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">💻</div>
+            <h3>Frontend</h3>
+            <p>Building responsive, interactive websites with HTML, CSS, and JavaScript.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">🧠</div>
+            <h3>Problem Solving</h3>
+            <p>Breaking down complex challenges and finding elegant, efficient solutions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image"><div class="placeholder-image">Project 1</div></div>
+            <h3 class="project-title">Modern E-Commerce Platform</h3>
+            <p class="project-description">A fully responsive e-commerce website with a clean design and smooth user experience.</p>
+            <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            <a href="#" class="btn btn-outline">View Details</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image"><div class="placeholder-image">Project 2</div></div>
+            <h3 class="project-title">Task Management App</h3>
+            <p class="project-description">An interactive task management application with add, edit, and delete functionality.</p>
+            <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">DOM</span><span class="tag">Responsive</span></div>
+            <a href="#" class="btn btn-outline">View Details</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image"><div class="placeholder-image">Project 3</div></div>
+            <h3 class="project-title">Portfolio Website</h3>
+            <p class="project-description">A personal portfolio showcasing my work with smooth animations and modern design.</p>
+            <div class="project-tags"><span class="tag">Design</span><span class="tag">CSS</span><span class="tag">UX</span></div>
+            <a href="#" class="btn btn-outline">View Details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-item"><div class="skill-header"><span class="skill-name">HTML</span><span class="skill-level">90%</span></div><div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div></div>
+          <div class="skill-item"><div class="skill-header"><span class="skill-name">CSS</span><span class="skill-level">85%</span></div><div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div></div>
+          <div class="skill-item"><div class="skill-header"><span class="skill-name">JavaScript</span><span class="skill-level">80%</span></div><div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div></div>
+          <div class="skill-item"><div class="skill-header"><span class="skill-name">UI Design</span><span class="skill-level">88%</span></div><div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div></div>
+          <div class="skill-item"><div class="skill-header"><span class="skill-name">AI Tools</span><span class="skill-level">75%</span></div><div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div></div>
+          <div class="skill-item"><div class="skill-header"><span class="skill-name">Responsive Design</span><span class="skill-level">92%</span></div><div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator" id="calculator">
+      <div class="container">
+        <h2 class="section-title">Project Price Estimator</h2>
+        <p class="calculator-subtitle">Estimate the cost of your web project</p>
+
+        <div class="calculator-wrapper">
+          <div class="calculator-form">
+            <div class="form-group">
+              <label for="websiteType">Website Type</label>
+              <select id="websiteType">
+                <option value="landing">Landing Page</option>
+                <option value="portfolio">Portfolio</option>
+                <option value="business">Business Website</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pageCount">Number of Pages</label>
+              <div class="range-slider">
+                <input type="range" id="pageCount" min="1" max="10" value="5" />
+                <span id="pageCountValue">5</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Design Complexity</label>
+              <div class="radio-group">
+                <label class="radio-label"><input type="radio" name="complexity" value="simple" /> Simple</label>
+                <label class="radio-label"><input type="radio" name="complexity" value="standard" checked /> Standard</label>
+                <label class="radio-label"><input type="radio" name="complexity" value="premium" /> Premium</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Add-ons</label>
+              <div class="checkbox-group">
+                <label class="checkbox-label"><input type="checkbox" id="contactFormAddon" checked /> Contact Form</label>
+                <label class="checkbox-label"><input type="checkbox" id="animations" checked /> Animations</label>
+                <label class="checkbox-label"><input type="checkbox" id="seoSetup" /> SEO Setup</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="calculator-result">
+            <div class="price-card">
+              <p class="price-label">Estimated Cost</p>
+              <div class="price-amount" id="totalPrice">$2,500</div>
+              <p class="price-note">Based on current selections</p>
+              <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-subtitle">Have a project in mind? Let's talk!</p>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Your Email</label>
+            <input type="email" id="contactEmail" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Your Message</label>
+            <textarea id="contactMessage" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+
+        <div class="success-message" id="successMessage">✓ Thank you! Your message has been sent successfully.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="copyright">© 2024 Your Name. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

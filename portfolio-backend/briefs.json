@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1779464539544,
+    "createdAt": "2026-05-22T15:42:19.544Z",
+    "name": "Mahsa",
+    "email": "Mahsa@gmail.com",
+    "brandName": "SBU Uni",
+    "websiteType": "landing",
+    "budget": "medium",
+    "deadline": "2026-06-06",
+    "goal": "hello ",
+    "features": {
+      "contactForm": false,
+      "animations": false,
+      "seo": true,
+      "blog": false,
+      "booking": false
+    },
+    "selectedFeatures": [
+      "seo"
+    ],
+    "complexity": "Simple"
+  }
+]
